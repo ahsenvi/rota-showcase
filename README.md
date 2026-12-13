@@ -6,7 +6,7 @@ Rota turns place recommendations found in travel articles and pasted post captio
 >
 > Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app/ai-products/rota) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
 
-![Check the locations](images/confirm.webp)
+![Rota trip setup on desktop, captured 13 December 2026](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/start.webp)
 
 ## Key product decisions
 
