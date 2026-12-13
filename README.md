@@ -4,7 +4,7 @@ Rota turns place recommendations found in travel articles and pasted post captio
 
 > **Status: in development.** It is a working product that has not been publicly launched. The source code is private. The problem is a hypothesis and has not been validated with users, and no users, reviews or adoption are claimed. This repository documents the product thinking.
 >
-> Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
+> Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app/ai-products/rota) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
 
 ![Check the locations](images/confirm.webp)
 
@@ -40,16 +40,18 @@ Recommendations pile up in blog posts, saved posts and notes. Before a trip the 
 - **Installable and offline:** add it to the home screen; after one online visit the last trip and plan open without a connection (map tiles and import still need a network). On Android the installed app takes a shared link or text from the share menu.
 - **First run:** a skippable three-step introduction and a backup reminder, because the trip lives only in the browser.
 
-| | |
-|---|---|
-| ![Import](images/import.webp) | ![Location step](images/confirm.webp) |
-| Paste text or a caption. | Automatic matches, and a branch choice where several came up. |
-| ![Places and map](images/places-map.webp) | ![Day plan](images/day-plan.webp) |
-| Places with their source sentences, on a map. | Editable day plan with times, drag-and-drop and remove or delete. |
-| ![Today](images/today.webp) | ![Day plan on a phone](images/mobile-day-plan.webp) |
-| The "Today" view. | The day plan at phone width. |
+## Current interface (13 December 2026)
 
-All screenshots use an invented sample text about Copenhagen and were captured on 25 November 2026, so they do not show the changes listed above (unmatched list, transport links, restore confirmation). The map results come from the live public geocoder and differ between runs.
+These current English-interface captures use invented Copenhagen sample data and show the hosted app at phone and desktop sizes. The location-review screen records an unavailable geocoder and labels saved estimates; it is not evidence of a successful live location search. The app's source commit for this capture was not independently identified. Images are hosted with the [Rota case study](https://ahsenvarlicgudel.vercel.app/ai-products/rota).
+
+| Mobile (390 × 844) | Desktop (1280 × 800) |
+|---|---|
+| ![Trip setup on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-start.webp) | ![Trip setup on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/start.webp) |
+| ![Text import on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-import.webp) | ![Text import on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/import.webp) |
+| ![Location review on mobile; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-confirm.webp) | ![Location review on desktop; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/confirm.webp) |
+| ![Places map on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-map.webp) | ![Places map on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/places-map.webp) |
+| ![Editable day plan on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-day-plan.webp) | ![Editable day plan on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/day-plan.webp) |
+| ![Today view on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-today.webp) | ![Today view on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/today.webp) |
 
 ## Selected product decisions and trade-offs
 
@@ -78,7 +80,7 @@ TypeScript, Next.js (vinext), React 19, Leaflet, Mozilla Readability, Zod and dr
 
 ## How it is built
 
-The owner decides scope, cost and release. Claude Code agents do the planning, implementation, code review and a browser walkthrough of the running app through GitHub issues, task branches and draft pull requests. They are started by GitHub events and a daily schedule, not by a continuous loop. The walkthrough and product-manager roles first ran on 25 and 26 November 2026: a first full walkthrough of the app filed 12 issues, two of them basic defects that were fixed and merged the next day. Between 27 November and 3 December 2026, 18 pull requests were merged, most of them fixes to name extraction, location matching and re-import. Weekly feature proposals have not run yet. Details and the flow diagram: [agent-based development](https://github.com/ahsenvi/product-decision-assistant-showcase/blob/main/docs/agent-based-development.md).
+Development work is tracked in GitHub issues with time-limited claims, task branches, independent review and CI; browser checks cover relevant cases that CI does not. Claude Code and Codex have both participated in controlled development work. The current portfolio record describes the workflow and its evidence: [Rota case study and current workflow](https://ahsenvarlicgudel.vercel.app/ai-products/rota). Automated multi-model routing and automatic merge are still being verified; the governance v1.1 rollout is in progress, and the main cloud routine was paused at the 13 December 2026 review.
 
 ## Limits and next steps
 
