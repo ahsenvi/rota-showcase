@@ -6,7 +6,7 @@ Rota turns place recommendations found in travel articles and pasted post captio
 >
 > Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app/ai-products/rota) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
 
-![Rota trip setup on desktop, captured 13 December 2026](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/start.webp)
+![Rota trip setup on desktop, captured 13 December 2026](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/start.webp)
 
 ## Key product decisions
 
@@ -46,12 +46,12 @@ These current English-interface captures use invented Copenhagen sample data and
 
 | Mobile (390 × 844) | Desktop (1280 × 800) |
 |---|---|
-| ![Trip setup on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-start.webp) | ![Trip setup on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/start.webp) |
-| ![Text import on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-import.webp) | ![Text import on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/import.webp) |
-| ![Location review on mobile; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-confirm.webp) | ![Location review on desktop; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/confirm.webp) |
-| ![Places map on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-map.webp) | ![Places map on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/places-map.webp) |
-| ![Editable day plan on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-day-plan.webp) | ![Editable day plan on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/day-plan.webp) |
-| ![Today view on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/mobile-today.webp) | ![Today view on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/main/public/images/ai-products/rota/today.webp) |
+| ![Trip setup on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-start.webp) | ![Trip setup on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/start.webp) |
+| ![Text import on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-import.webp) | ![Text import on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/import.webp) |
+| ![Location review on mobile; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-confirm.webp) | ![Location review on desktop; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/confirm.webp) |
+| ![Places map on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-map.webp) | ![Places map on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/places-map.webp) |
+| ![Editable day plan on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-day-plan.webp) | ![Editable day plan on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/day-plan.webp) |
+| ![Today view on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-today.webp) | ![Today view on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/today.webp) |
 
 ## Selected product decisions and trade-offs
 
