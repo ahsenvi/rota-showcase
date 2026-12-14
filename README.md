@@ -6,7 +6,7 @@ Rota turns place recommendations found in travel articles and pasted post captio
 >
 > Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app/ai-products/rota) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
 
-![Rota's current trip and places view on desktop, captured from the hosted app on 14 December 2026](images/rota-current-desktop-1280x800.png)
+![Rota's current trip and places view on desktop, captured from the hosted app on 14 December 2026](rota-current-desktop-1280x800.png)
 
 ## Key product decisions
 
@@ -46,7 +46,7 @@ These English-language screenshots were captured directly from the hosted app at
 
 | Mobile (390 × 844) | Desktop (1280 × 800) |
 |---|---|
-| ![Current places list on mobile](images/rota-current-mobile-390x844.png) | ![Current trip and places view on desktop](images/rota-current-desktop-1280x800.png) |
+| ![Current places list on mobile](rota-current-mobile-390x844.png) | ![Current trip and places view on desktop](rota-current-desktop-1280x800.png) |
 
 ## Selected product decisions and trade-offs
 
