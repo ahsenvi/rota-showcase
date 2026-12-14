@@ -6,7 +6,7 @@ Rota turns place recommendations found in travel articles and pasted post captio
 >
 > Part of [Ahsen Varlı İçgüdel's portfolio](https://ahsenvarlicgudel.vercel.app/ai-products/rota) · [LinkedIn](https://www.linkedin.com/in/ahsen-varl%C4%B1-i%C3%A7g%C3%BCdel-2b785018)
 
-![Rota trip setup on desktop, captured 13 December 2026](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/start.webp)
+![Rota's current trip and places view on desktop, captured from the hosted app on 14 December 2026](images/rota-current-desktop-1280x800.png)
 
 ## Key product decisions
 
@@ -40,18 +40,13 @@ Recommendations pile up in blog posts, saved posts and notes. Before a trip the 
 - **Installable and offline:** add it to the home screen; after one online visit the last trip and plan open without a connection (map tiles and import still need a network). On Android the installed app takes a shared link or text from the share menu.
 - **First run:** a skippable three-step introduction and a backup reminder, because the trip lives only in the browser.
 
-## Current interface (13 December 2026)
+## Current interface (14 December 2026)
 
-These current English-interface captures use invented Copenhagen sample data and show the hosted app at phone and desktop sizes. The location-review screen records an unavailable geocoder and labels saved estimates; it is not evidence of a successful live location search. The app's source commit for this capture was not independently identified. Images are hosted with the [Rota case study](https://ahsenvarlicgudel.vercel.app/ai-products/rota).
+These English-language screenshots were captured directly from the hosted app at [rota-travelapp.com](https://rota-travelapp.com/) on 14 December 2026, using its displayed Copenhagen sample trip with 8 places. They show the current five-step trip flow and places list at the stated viewport sizes. The app source commit for this capture was not independently identified.
 
 | Mobile (390 × 844) | Desktop (1280 × 800) |
 |---|---|
-| ![Trip setup on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-start.webp) | ![Trip setup on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/start.webp) |
-| ![Text import on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-import.webp) | ![Text import on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/import.webp) |
-| ![Location review on mobile; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-confirm.webp) | ![Location review on desktop; geocoder unavailable](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/confirm.webp) |
-| ![Places map on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-map.webp) | ![Places map on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/places-map.webp) |
-| ![Editable day plan on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-day-plan.webp) | ![Editable day plan on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/day-plan.webp) |
-| ![Today view on mobile](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/mobile-today.webp) | ![Today view on desktop](https://raw.githubusercontent.com/ahsenvi/professional-portfolio/a5ce17275ae3530aeb4925a80454b30fc998bb42/public/images/ai-products/rota/today.webp) |
+| ![Current places list on mobile](images/rota-current-mobile-390x844.png) | ![Current trip and places view on desktop](images/rota-current-desktop-1280x800.png) |
 
 ## Selected product decisions and trade-offs
 
