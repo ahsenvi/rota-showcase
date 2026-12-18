@@ -36,11 +36,15 @@ Recommendations pile up in blog posts, saved posts and notes. Before a trip the 
 - **Unmatched places stay visible:** the result screen lists each candidate that found no location with its name, its source sentence and the reason.
 - **Travel between stops:** a Google Maps link per leg, with a public-transport suggestion when the leg is over 30 minutes. Times remain straight-line estimates.
 - **Safer re-import and restore:** replacing an earlier import keeps the notes and custom names on places you saved, and restoring a backup over an existing trip asks for confirmation first.
+- **Plan guard:** if every selected place still lacks a verified location, the plan is not built with empty days; the app points to fixing the location instead (rota#332). In re-import, a renamed place that matches the same OpenStreetMap object is merged instead of added twice, and the user's name and note are kept (rota#339).
+- **Today view and map details:** focus moves to the new day's heading when the day changes, and an empty day has previous-day and next-day buttons (rota#335). A stop without a location shows one "no valid location added" notice instead of repeated ones (rota#340). The map no longer starts fixed on Copenhagen: it centres on the destination when it is in the built-in Turkey destination table, and otherwise shows a neutral world view without inventing coordinates (rota#336). The footer logo stays on one line (rota#337).
 - **Today view**, a map, Google Maps day links, KML for Google My Maps and a JSON backup.
 - **Installable and offline:** add it to the home screen; after one online visit the last trip and plan open without a connection (map tiles and import still need a network). On Android the installed app takes a shared link or text from the share menu.
 - **First run:** a skippable three-step introduction and a backup reminder, because the trip lives only in the browser.
 
 ## Current interface (14 December 2026)
+
+> The screenshots below were not refreshed on 18 December 2026; changes listed above after 14 December are not shown in them. These changes were verified by tests described in their pull requests, not visually in this repository.
 
 These English-language screenshots were captured directly from the hosted app at [rota-travelapp.com](https://rota-travelapp.com/) on 14 December 2026, using its displayed Copenhagen sample trip with 8 places. They show the current five-step trip flow and places list at the stated viewport sizes. The app source commit for this capture was not independently identified.
 
@@ -75,7 +79,7 @@ TypeScript, Next.js (vinext), React 19, Leaflet, Mozilla Readability, Zod and dr
 
 ## How it is built
 
-Development work is tracked in GitHub issues with time-limited claims, task branches, independent review and CI; browser checks cover relevant cases that CI does not. Claude Code and Codex have both participated in controlled development work. The current portfolio record describes the workflow and its evidence: [Rota case study and current workflow](https://ahsenvarlicgudel.vercel.app/ai-products/rota). Automated multi-model routing and automatic merge are still being verified; the governance v1.1 rollout is in progress, and the main cloud routine was paused at the 13 December 2026 review.
+Development work is tracked in GitHub issues with time-limited claims, task branches, independent review and CI; browser checks cover relevant cases that CI does not. Claude Code and Codex have both participated in controlled development work. The current portfolio record describes the workflow and its evidence: [Rota case study and current workflow](https://ahsenvarlicgudel.vercel.app/ai-products/rota). A Claude-independent job-queue pilot (rota#331) only reads GitHub and writes a plan to the Actions summary; it does not claim, merge or deploy. Automated multi-model routing and automatic merge are still being verified; the governance v1.1 rollout is in progress, and the main cloud routine was paused at the 13 December 2026 review.
 
 ## Limits and next steps
 
